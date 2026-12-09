@@ -2,15 +2,18 @@
 
 54 list templates organized by business function.
 
-- [Workforce](lists/workforce.md)
-- [Projects](lists/projects.md)
-- [Safety](lists/safety.md)
-- [Materials](lists/materials.md)
-- [Quality Control](lists/quality-control.md)
-- [Finance](lists/finance.md)
-- [Equipment](lists/equipment.md)
-- [Compliance](lists/compliance.md)
-- [Procurement](lists/procurement.md)
+| Business function | Templates |
+| --- | ---: |
+| [Workforce](lists/workforce.md) | 8 |
+| [Projects](lists/projects.md) | 7 |
+| [Safety](lists/safety.md) | 6 |
+| [Materials](lists/materials.md) | 6 |
+| [Quality Control](lists/quality-control.md) | 5 |
+| [Finance](lists/finance.md) | 7 |
+| [Equipment](lists/equipment.md) | 5 |
+| [Compliance](lists/compliance.md) | 5 |
+| [Procurement](lists/procurement.md) | 5 |
+| **Total** | **54** |
 
 ## Agent prompts
 
